@@ -144,6 +144,7 @@
     .fig { counter-increment: fig; }
     .fig img, .fig video { width: 100%; height: auto; mix-blend-mode: multiply; }
     .fig.lead img, .fig.lead video { max-height: 640px; object-fit: contain; }
+    .fig.sim video { max-width: 460px; margin: 0 auto; }
     .fig figcaption { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); margin-top: 0.75rem; padding-top: 0.6rem; border-top: 1px solid var(--rule); font-size: 0.85rem; line-height: 1.45; color: var(--ink-2); }
     .fig figcaption::before { content: "Fig." counter(fig); font-family: var(--mono); font-size: 0.7rem; color: var(--muted); padding-top: 0.1rem; }
 
@@ -373,6 +374,7 @@
           <figure class="fig"><img src="resources for webpage/Media/Methalox Gas Generator/Injector Manifold Plate.png" alt="Injector manifold plate with volute channel" loading="lazy"><figcaption>Manifold plate with the propellant volute feeding the injector.</figcaption></figure>
           <figure class="fig"><img src="resources for webpage/Media/Methalox Gas Generator/Injector Face.png" alt="Hot-side face of the injector" loading="lazy"><figcaption>Hot-side injector face: central element and the ring of film-cooling orifices.</figcaption></figure>
         </div>
+        <figure class="fig sim"><video autoplay muted loop playsinline preload="metadata" aria-label="2D combustion simulation showing the chamber temperature field"><source src="resources for webpage/Media/Methalox Gas Generator/Combustion Mixing Sim.mp4" type="video/mp4"></video><figcaption>2D combustion and turbulence simulation used to verify mixing in the chamber, colored by static temperature.</figcaption></figure>
       </div>
     </article>
 
