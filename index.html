@@ -110,6 +110,9 @@
     .tl-company { grid-column: 3; color: var(--accent); font-size: 0.92rem; margin: 0.15rem 0 0.7rem; }
     .tl-card ul { grid-column: 3; padding-left: 1rem; max-width: 70ch; }
     .tl-card ul li { color: var(--ink-2); margin-bottom: 0.3rem; }
+    .tl-media { grid-column: 3; max-width: 300px; margin-top: 1rem; }
+    .tl-media video { width: 100%; height: auto; aspect-ratio: 480 / 596; background: var(--rule); }
+    .tl-media figcaption { margin-top: 0.6rem; padding-top: 0.5rem; border-top: 1px solid var(--rule); font-size: 0.82rem; line-height: 1.45; color: var(--ink-2); }
 
     /* ── Work index ── */
     .work-index { list-style: none; margin: 0 0 5rem 4.5rem; counter-reset: idx; }
@@ -187,7 +190,7 @@
       .portrait { max-width: 200px; }
       .facts { grid-template-columns: 1fr; }
       .tl-item { grid-template-columns: 1fr; }
-      .tl-date, .tl-header h3, .tl-company, .tl-card ul { grid-column: 1; grid-row: auto; }
+      .tl-date, .tl-header h3, .tl-company, .tl-card ul, .tl-media { grid-column: 1; grid-row: auto; }
       .work-index, .skills-grid, .pub-card { margin-left: 0; }
       .work-index a { grid-template-columns: 2.25rem minmax(0, 1fr); }
       .work-index .c { display: none; }
@@ -298,6 +301,7 @@
             <li>Integrated the turbine (409 kW target, 50,000 RPM, FoS 2.0 on Inconel 718) into the turbopump; co-authored the AIAA paper and presented it at an AIAA regional conference</li>
             <li>Assembled, leak-tested and troubleshot the test stand for a 3.1 kN GRCop-42 printed kerolox engine (3 s and 10 s hot fires)</li>
           </ul>
+          <figure class="tl-media"><video autoplay muted loop playsinline preload="metadata" poster="resources for webpage/Media/3.1 kN Kerolox Engine/Hot Fire Poster.jpg" aria-label="Hot fire of the 3.1 kN kerolox engine on the test stand"><source src="resources for webpage/Media/3.1 kN Kerolox Engine/Hot Fire.mp4" type="video/mp4"></video><figcaption>Hot fire of the 3.1 kN GRCop-42 kerolox engine. My part was leak testing and troubleshooting the stand to get it ready to fire.</figcaption></figure>
         </div>
       </div>
       <div class="tl-item reveal">
