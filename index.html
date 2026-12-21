@@ -84,9 +84,6 @@
     .hero-links a { font-weight: 600; font-size: 1rem; display: flex; justify-content: space-between; border-bottom: 1px solid var(--rule); padding-bottom: 0.35rem; }
     .hero-links a::after { content: "\2197"; color: var(--muted); }
     .hero-links a:hover { color: var(--accent); }
-    .hero-strip { background: var(--dark); color: #c9ced3; }
-    .hero-strip video { width: 100%; height: clamp(220px, 34vw, 460px); object-fit: cover; object-position: 55% 50%; }
-    .hero-strip figcaption { display: flex; justify-content: space-between; gap: 1rem; padding: 0.7rem var(--pad); font-family: var(--mono); font-size: 0.72rem; color: #8b9298; }
 
     /* ── About ── */
     .about-grid { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
@@ -235,12 +232,6 @@
       </div>
     </div>
   </div>
-  <figure class="hero-strip">
-    <video autoplay muted loop playsinline preload="auto" id="heroVideo" poster="resources for webpage/Media/Oxygen Rich Staged Combustion/Nozzle Startup Sim Poster.jpg">
-      <source src="resources for webpage/Media/Oxygen Rich Staged Combustion/Nozzle Startup Sim HD.mp4" type="video/mp4">
-    </video>
-    <figcaption><span>Transient CFD, de Laval nozzle start-up, velocity magnitude</span><span>Ansys Fluent</span></figcaption>
-  </figure>
 </header>
 <!-- ═══════════════════════════════════════════════════════════
      ABOUT
